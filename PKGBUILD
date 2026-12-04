@@ -1,11 +1,11 @@
 # Maintainer: Ben Schneider <ben@bens.haus>
 
 pkgbase=linux-rpi5
-pkgver=7.3.6
-_commit=aa0b80381aedaada7fd44410e43b384705eb25a9
+pkgver=7.3.7
+_commit=ca2a655ab584baa5b7b284ed3b1e0db0a56dc37a
 _bluezcommit=cdf61dc691a49ff01a124752bd04194907f0f9cd
 _srcname=linux-rpi
-pkgrel=2
+pkgrel=1
 pkgdesc='Vendor kernel and modules for Raspberry Pi 5'
 arch=(aarch64)
 url='https://www.raspberrypi.com/'
@@ -23,7 +23,7 @@ source=(
   "BCM4345C0.hcd::https://raw.githubusercontent.com/RPi-Distro/bluez-firmware/$_bluezcommit/debian/firmware/broadcom/BCM4345C0.hcd"
   "config.txt"
 )
-sha256sums=('c5f935c2e23ee2b047f9f5ed7315f2a85ceff6faffb1ec3b661cd57c9cf9ee4a'
+sha256sums=('ee2424a5bde1fca220dd7ba87aad7e06f26374c7c168ca74e25ab2c6e9726150'
             '51c45e77ddad91a19e96dc8fb75295b2087c279940df2634b23baf71b6dea42c'
             'abffd00d52c252088ea292eddf45d95e058fa58d98085c16aacead7a0cd43430')
 
