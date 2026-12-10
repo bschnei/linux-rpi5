@@ -2,10 +2,10 @@
 
 pkgbase=linux-rpi5
 pkgver=7.3.8
-_commit=adeca551a56f06259e671fe16d123fecd0f7d97c
+_commit=e7399099dc6a047f0d15383ce0f893a3359e6805
 _bluezcommit=cdf61dc691a49ff01a124752bd04194907f0f9cd
 _srcname=linux-rpi
-pkgrel=1
+pkgrel=2
 pkgdesc='Vendor kernel and modules for Raspberry Pi 5'
 arch=(aarch64)
 url='https://www.raspberrypi.com/'
@@ -23,7 +23,7 @@ source=(
   "BCM4345C0.hcd::https://raw.githubusercontent.com/RPi-Distro/bluez-firmware/$_bluezcommit/debian/firmware/broadcom/BCM4345C0.hcd"
   "config.txt"
 )
-sha256sums=('01a954d1ec6d0172181c6f8b478752923a16afb14bfec46a3ed925959809d9b0'
+sha256sums=('43166cf4ad8ebdeaeee16c8e9091bef0f805524e8659d29eaa0c14ae32de8052'
             '51c45e77ddad91a19e96dc8fb75295b2087c279940df2634b23baf71b6dea42c'
             'abffd00d52c252088ea292eddf45d95e058fa58d98085c16aacead7a0cd43430')
 
