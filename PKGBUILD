@@ -103,6 +103,10 @@ prepare() {
   # enable PSI by default (vendor disables it) -- needed by systemd-oomd
   scripts/config --disable CONFIG_PSI_DEFAULT_DISABLED
 
+  # Enable in-kernel config to match Arch's default
+  scripts/config --enable CONFIG_IKCONFIG
+  scripts/config --enable CONFIG_IKCONFIG_PROC
+
   scripts/config --refresh
   make -s kernelrelease > version
   echo "Prepared $pkgbase version $(<version)"
